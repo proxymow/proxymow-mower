@@ -1,5 +1,6 @@
+include <../shared/Constants.scad>
 //Bearing BackPlate
-include <Constants.scad>
+//modified version with through-hole for shaft
 
 module back_plate() {
     /*
@@ -79,4 +80,3 @@ module circular_fillet(extent=10, dia=10, angle=360) {
     }
 }
 back_plate();
-*circular_fillet(extent=10, dia=drive_bearing_bush_dia, angle=180);

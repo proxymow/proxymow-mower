@@ -111,7 +111,14 @@ spindle_thread_z_factor = 1.0;
 //drive sprocket shaft
 drive_sprocket_shaft_num_turns = 14;
 bearing_section_length = 10;//mm
+open_bearing_section_length = 20;//mm
 back_bearing_stub_dia = 7.95;//mm for 8mm hole in bearing
+
+//drive sprocket collar
+collar_thickness = 6;
+collar_screw_hole_dia = 2.7;
+collar_screw_counterbore_dia = 5;
+collar_screw_counterbore_depth = 3;
 
 //drive sprocket cog
 tth_num_teeth = 9;
